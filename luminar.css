@@ -1,0 +1,164 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+}
+.navbar-brand .img1 {
+  width: 105%;  /* adjust as needed */
+height:70px;
+  margin-right: 7px;
+}
+.navbar-nav .nav-link{  
+    text-decoration: none;
+    color:rgb(58, 59, 69);
+    font-weight: 600;
+}
+.navbar-nav .nav-item .nav-link.active{
+    color: purple;
+}
+.downdata:hover>.downmenu{
+display:block;
+}
+.down-data > .downtoggle:active {
+  pointer-events: none;
+}
+
+.downdata:hover>.downmenu {
+  animation: pulse 2s ease; /* or include 'infinite' if needed */
+}
+
+@keyframes pulse {
+  0%   { transform: translateY(-20px); }
+
+  100% { transform: translateY(0); }
+}
+.footer{
+  bottom:0px;
+  left:0px;
+}
+.container{
+  width:100%;
+  height:500px;
+}
+.rows{
+  width:100%;
+  height:650px;
+  background-color: grey;
+  display:flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+.first-class{
+  margin-bottom:180px;
+  padding:5px;
+ 
+}
+.first-img{
+  width:80%;
+  height:70px;
+
+}
+.img2{
+  width:100%;
+  height:100%;
+}
+.second-img{
+  margin:10px 0px;
+  width:80%;
+  display:flex;
+  flex-direction: row;
+  justify-content:space-around;
+  align-items: center;
+
+}
+.img3{
+  width:41%;
+
+
+}
+.second-class{
+  width:100%;
+}
+.third-img{
+width:34%;
+margin: 10px;
+}
+.img4{
+width:100%;
+}
+.logo-head{
+  width:34%;
+  display:flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+.brands{
+  width: 20px;
+  font-size:25px;
+}
+/* i{
+  font-size:25px;
+} */
+.dropdown-toggle{
+  margin:0px 20px;
+}
+.one{
+  width:100%;
+  display:flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+
+}
+.twoone{
+  width: 50%;
+}
+.contact-section{
+  margin:10px 0px;
+  font-size: 22px;
+}
+.one{
+  padding:7px;
+}
+dd,dt{
+  text-transform: capitalize;
+}
+
+.drop-borders{
+  width:300px;
+  height:390px;
+    display:flex;
+  justify-content: center;
+}
+.map{
+  padding:10px;
+  background-color: rgb(151, 51, 146);
+}
+.map iframe{
+  width:100%;
+  border-radius: 15px;
+} 
+.text-style{
+  padding:15px;
+  font-size:14px;
+  line-height: 1.5;
+}
+.content{
+  font-weight: 700;
+}
+.icons{
+  bottom:5px;
+  right:5px;
+  position:fixed;
+  background-color: purple;
+padding:5px;
+border-radius:50%;
+}
+.icon{
+  color: white;
+font-size:26px;
+}
+html{
+  scroll-behavior: smooth;
+}
